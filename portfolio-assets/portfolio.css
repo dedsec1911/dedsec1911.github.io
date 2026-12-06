@@ -126,3 +126,20 @@ footer p{text-align:center}
 @media(max-width:1040px){.site{width:calc(100% - 42px)}.hero{min-height:0}.hero-copy{padding:35px 26px}.hero-art{padding:34px 29px 53px;min-height:420px}.photo-frame{width:min(82%,310px)}.code-card{right:18px;bottom:23px}.brand,.nav-contact{padding:15px 12px}.top nav a{padding:15px 9px}.experience{grid-template-columns:1fr}.experience-label{border-right:0;border-bottom:var(--border);flex-direction:row;justify-content:space-between;align-items:center;padding:12px 22px}}
 @media(max-width:720px){.site{margin:12px auto 20px;width:calc(100% - 26px);box-shadow:4px 4px var(--ink)}.top{position:static;flex-wrap:wrap}.top nav{width:100%;flex:auto;order:3;border-top:var(--border);justify-content:space-evenly;flex-wrap:wrap}.top nav a{padding:12px 5px;font-size:.64rem}.brand,.nav-contact{padding:12px 9px;font-size:.68rem}.hero,.work-grid,.career-grid{grid-template-columns:1fr}.hero-copy{padding:29px 17px 34px}h1{font-size:clamp(2.4rem,10.7vw,4.65rem)}.hero-art{border-left:0;border-top:var(--border);min-height:0;padding:32px 38px 54px}.photo-frame{width:min(67%,250px)}.spark{right:19px;top:18px}.code-card{width:min(239px,67%);bottom:15px;right:13px}.skills{display:grid;grid-template-columns:1fr}.skills h2{border:0;border-bottom:var(--border);padding:9px 15px}.skills ul{grid-template-columns:repeat(3,1fr)}.skills li:nth-child(-n+3){border-bottom:1px solid #15151540}.skills li:nth-child(3){border-right:0}.credentials,.contact{border-left:0;border-top:var(--border)}.panel{padding:20px 15px 24px}.credential{padding:14px}.project-visual{height:clamp(182px,53vw,290px);padding:13px}.project-body{padding:14px 12px 19px}.project-title h3{font-size:1.04rem}.project-body p{font-size:.94rem}.experience-label{padding:12px 15px}.contact{min-height:245px}.contact-star{font-size:10rem;bottom:-24px}.contact h2{font-size:2.4rem}footer{flex-wrap:wrap}footer p{order:3;width:100%;border-top:var(--border);padding:11px}footer>a:last-child{padding:12px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.about-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+.about-card h2 { margin: 0.35rem 0 0.75rem; }
+.about-card p + p { margin-top: 0.75rem; }
+.profile-facts { display: grid; align-content: start; gap: 0.8rem; margin: 0; }
+.profile-facts div { border-top: 1px solid currentColor; padding-top: 0.65rem; }
+.profile-facts dt { font-weight: 700; }
+.profile-facts dd { margin: 0.2rem 0 0; }
+@media (max-width: 700px) {
+  .about-card { grid-template-columns: 1fr; }
+}
